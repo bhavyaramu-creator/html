@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>My Favourite Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #F0F0F2; }
+    h1   { color: #FF5A43; }
+    .card-label { font-size: 11px; color: #999; text-transform: uppercase; }
+    pre  { font-size: 13px; color: #333; }
+  </style>
+</head>
+<body>
+ <div class="card">
+    <h2>My Favourite Contact</h2>
+    <p>Name:<span id="name"></span></p>
+    <p>Phone Number:<span id="phonenumber"></span></p>
+    <p>Work:<span id="Work"></span></p>
+    <p>Relationship:<span id="Relationship"></span></p>
+    <p>City:<span id="city"></span></p>
+ </div>
+ <script>
+    var MyFavouritecontact={
+    name:"Bhavya",
+     phonenumber: " 09739442002",
+      Work: "Own Office",
+      Relationship:"mother",
+       city: "bengaluru"
+    };
+    document.getElementById("name").textContent=MyFavouritecontact.name;
+     document.getElementById("phonenumber").textContent=MyFavouritecontact.phonenumber;
+      document.getElementById("Work").textContent=MyFavouritecontact["Work"];
+       document.getElementById("Relationship").textContent=MyFavouritecontact.Relationship;
+       document.getElementById("city").textContent=MyFavouritecontact["city"];
+ </script>
+
+    
+</body>
+</html>
