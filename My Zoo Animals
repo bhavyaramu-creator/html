@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>My Zoo Animals</title>
+</head>
+<body>
+    <h1>My Zoo Animals</h1>
+    <p>Click the button to open the zoo animals</p>
+
+    <div id="zoo">
+        <p>Zone1: <span id="zone1"></span></p>
+        <p>Zone2: <span id="zone2"></span></p>
+        <p>Zone3: <span id="zone3"></span></p>
+        <p>Total Animals: <span id="Total"></span></p>
+    </div>
+
+    <button onclick="Open_animal_zoo()">Open animals zoo</button>
+
+    <p id="status"></p>
+
+    <script>
+        function Open_animal_zoo(){
+            document.getElementById("zone1").innerHTML = "Lion";
+            document.getElementById("zone2").innerHTML = "Tiger";
+            document.getElementById("zone3").innerHTML = "Snake";
+
+            document.getElementById("Total").innerHTML = "3";
+
+            document.getElementById("zoo").style.backgroundColor = "lightgreen";
+
+            document.getElementById("status").innerHTML =document.title + "  is now open";
+        }
+    </script>
+    
+</body>
+</html>
