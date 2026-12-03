@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>My Game Profile</title>
+</head>
+<body>
+    <h1>My Game Profile</h1>
+    <button onclick="showprofile()">showprofile</button>
+
+    <p>Name :<span id="name"></span></p>
+     <p>Score :<span id="score"></span></p>
+      <p>Top score :<span id="record"></span></p>
+       <p>Rank :<span id="rank"></span></p>
+        <p>greeting :<span id="greeting"></span></p>
+         <p>Stars :<span id="stars"></span></p>
+          <p>Bonus Level :<span id="bonus"></span></p>
+           <p>Team Name :<span id="team"></span></p>
+
+    <script>
+
+        function showprofile(){
+            let name="Dhaiwik";
+            let score= 84;
+            let iswinner=true;
+            let bonus= null;
+            let  team;
+
+            let isTopScore=(score == 100);
+            let rank;
+
+            if(score >= 80){
+                rank="Gold";
+            }
+
+            else if(score >= 50){
+                rank="Silver";
+            }
+
+             else{
+                rank="Bronze";
+            }
+
+            let stars="";
+            let count= 1;
+            while(count <= 5){
+                stars=stars +"* ";
+                count++;
+            }
+
+            document.getElementById("name").innerHTML =name;
+            document.getElementById("score").innerHTML =score;
+            document.getElementById("record").innerHTML =isTopScore;
+            document.getElementById("rank").innerHTML =rank;
+            document.getElementById("greeting").innerHTML ="Welcome to the Game";
+            document.getElementById("stars").innerHTML =stars;
+            document.getElementById("bonus").innerHTML =bonus;
+            document.getElementById("team").innerHTML =team;
+        }
+    </script>
+
+    
+</body>
+</html>
