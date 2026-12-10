@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>My Playlist Sorter</title>
+</head>
+<body>
+   <h1>Sort and Reverse</h1>
+
+   <button onclick="SortSongs()">Sort A to Z order </button>
+   <button onclick="ReverseSongs()">Reverse Order </button>
+
+
+   <p id="nameResult"></p>
+   <p id="countResult"></p>
+
+   <h3>Map</h3>
+   <button onclick="addlabel()">Add Plays label </button>
+    
+    <p id="labelResult"></p>
+
+    <script>
+        var songs=["Zoom","Bounce","Glow","Rush","Spark"];
+        var plays=[440,84,210,180,175];
+
+          document.getElementById("nameResult").innerHTML =songs;
+            document.getElementById("countResult").innerHTML =plays;
+              document.getElementById("labelResult").innerHTML ="Press the button";
+
+              function SortSongs(){
+                 songs.sort();
+                   document.getElementById("nameResult").innerHTML =songs;
+              }
+
+              function ReverseSongs(){
+                 songs.reverse();
+                   document.getElementById("nameResult").innerHTML =songs;
+              }
+
+              function addlabel(){
+                 var result=plays.map(function(c){
+                    return c * 2;
+                 });
+                   document.getElementById("labelResult").innerHTML ="Doubled plays :" + result;
+              }
+
+
+    </script>
+
+</body>
+</html>
