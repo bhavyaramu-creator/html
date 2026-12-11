@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>My Magic Word Lab</title>
+</head>
+<body>
+
+    <h1>Magic Word Lab</h1>
+
+    <h3>Typeof</h3>
+    <h5 id="a"></h5>
+
+      <h3>Search</h3>
+    <h5 id="b"></h5>
+
+      <h3>Replace</h3>
+    <h5 id="c"></h5>
+
+      <h3>String Convert</h3>
+    <h5 id="d"></h5>
+    <h5 id="dd"></h5>
+
+
+      <h3>Error Try Catch</h3>
+    <h5 id="e"></h5>
+
+    <script>
+        let name="Magic World";
+          document.getElementById("a").innerHTML =typeof name;
+
+          let word ="Welcome to Magic World";
+          document.getElementById("b").innerHTML =word.search("M");
+
+          document.getElementById("c").innerHTML =word.replace("Magic","Wonder");
+
+          let num =100;
+          let num1=400;
+          document.getElementById("d").innerHTML =String(num)+String(num1);
+          document.getElementById("dd").innerHTML =(num)+(num1);
+
+          try {
+          
+            let x = y + 10;
+          }
+          catch (error){
+            document.getElementById("e").innerHTML ="An Error  Occurred !";
+          }
+    </script>
+
+    
+</body>
+</html>
